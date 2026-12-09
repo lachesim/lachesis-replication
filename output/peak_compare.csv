@@ -1,0 +1,13 @@
+"macro","proto","lachesim","same"
+"vpkN","2000","2000",TRUE
+"vpkTnone","0.124","0.112",FALSE
+"vpkTZ","0.158","0.132",FALSE
+"vpkTZW","0.090","0.108",FALSE
+"vpkSdZ","0.48","0.48",TRUE
+"vpkSdZW","0.27","0.28",FALSE
+"vpkCorZ","0.32","0.32",TRUE
+"vpkCorZW","0.85","0.84",FALSE
+"vpkLaterZ","63","61",FALSE
+"vpkHZW","-0.07","-0.09",FALSE
+"vpkBarZ","0.070","0.072",FALSE
+"vpkBarZW","0.050","0.067",FALSE

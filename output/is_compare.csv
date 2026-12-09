@@ -1,0 +1,10 @@
+"macro","proto","lachesim","same"
+"visNbank","10^{5}","10^{5}",TRUE
+"visNeval","1000","1000",TRUE
+"visMeanAbs","4\times10^{-4}","4\times10^{-4}",TRUE
+"visQ","2\times10^{-3}","2\times10^{-3}",TRUE
+"visMax","0.009","0.024",FALSE
+"visMissDiff","8\times10^{-5}","7\times10^{-5}",FALSE
+"visEssLo","18\,000","36\,000",FALSE
+"visEssHi","58\,000","83\,000",FALSE
+"visEssLowShare","0.2","0.3",FALSE
