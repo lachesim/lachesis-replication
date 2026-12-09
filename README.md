@@ -10,6 +10,7 @@ Distribution as a Design Object* with the R package
 - `R/worlds.R` defines the worlds of the paper (instances A and B); every script sources it.
 - `scripts/NN_*.R` each reproduce one group of results; run them from the project root.
 - `output/` holds the results: comparison tables, LaTeX macros and figures.
+- `R/macros.R` formats numbers as LaTeX macros and compares them with `proto/values_demo_v018.tex`, the prototype values of paper draft v0.18 (kept during the comparison with the prototype).
 - `run_all.R` runs all scripts in order.
 
 ## Scripts
@@ -17,6 +18,7 @@ Distribution as a Design Object* with the R package
 | Script | Paper | Output |
 |---|---|---|
 | `00_cards.R` | Appendix B instance cards, Section 4 | `output/cards_compare.csv` |
+| `01_induced.R` | Section 6.1, induced PH/AFT (`\vin...`) | `output/values_induced.tex`, curves for Figure 4 |
 
 ## Requirements
 
