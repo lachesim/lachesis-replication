@@ -1,0 +1,15 @@
+"macro","proto","lachesim","same"
+"veqV","0.275","0.275",TRUE
+"veqHRind","1.88","1.88",TRUE
+"veqHRobsEnd","1.19","1.19",TRUE
+"veqR","200","200",TRUE
+"veqN","2000","2000",TRUE
+"veqNbig","20000","20000",TRUE
+"veqCens","30","30",TRUE
+"veqLogrankP","0.97","0.90",FALSE
+"veqVhatAG","0.268","0.268",TRUE
+"veqVsdAG","0.073","0.070",FALSE
+"veqVhatAGzero","0.263","0.271",FALSE
+"veqVsdAGzero","0.072","0.073",FALSE
+"veqHRhatAG","1.88","1.89",FALSE
+"veqHRhatAGzero","1.90","1.90",TRUE
