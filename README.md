@@ -20,6 +20,7 @@ Distribution as a Design Object* with the R package
 | `00_cards.R` | Appendix B instance cards, Section 4 | `output/cards_compare.csv` |
 | `01_induced.R` | Section 6.1, induced PH/AFT (`\vin...`) | `output/values_induced.tex`, curves for Figure 4 |
 | `02_mech.R` | Section 6.4, Harrell's C and remaining shares (`\vmc...`) | `output/values_mech.tex` |
+| `03_dial.R` | Section 6.2, information dial in B (`\vdl...`) | `output/values_dial.tex`, `output/dial_B.csv` for Figure 5 |
 
 ## Requirements
 
