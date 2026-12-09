@@ -21,6 +21,8 @@ Distribution as a Design Object* with the R package
 | `01_induced.R` | Section 6.1, induced PH/AFT (`\vin...`) | `output/values_induced.tex`, curves for Figure 4 |
 | `02_mech.R` | Section 6.4, Harrell's C and remaining shares (`\vmc...`) | `output/values_mech.tex` |
 | `03_dial.R` | Section 6.2, information dial in B (`\vdl...`) | `output/values_dial.tex`, `output/dial_B.csv` for Figure 5 |
+| `04_peak.R` | Section 6.3, oracle peak vs individual peak in B (`\vpk...`) | `output/values_peak.tex`, `output/peak_B_individual.csv` for Figure 6a-b |
+| `05_is_check.R` | Section 5.2, importance sampling vs grid in A (`\vis...`); about 30 min | `output/values_is.tex` |
 
 ## Requirements
 
