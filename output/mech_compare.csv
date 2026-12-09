@@ -1,0 +1,13 @@
+"macro","proto","lachesim","same"
+"vmcN","20000","20000",TRUE
+"vmcCZtwo","0.505","0.501",FALSE
+"vmcCZone","0.552","0.549",FALSE
+"vmcCWtime","0.641","0.633",FALSE
+"vmcCtrueH","0.593","0.593",TRUE
+"vmcCtrueT","0.684","0.680",FALSE
+"vmcCse","0.003","0.003",TRUE
+"vmcZshare","0.493","0.493",TRUE
+"vmcPS","0.116","0.115",FALSE
+"vmcG","0.187","0.186",FALSE
+"vmcLN","0.190","0.190",TRUE
+"vmcNA","2000","2000",TRUE
