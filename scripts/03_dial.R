@@ -5,7 +5,7 @@
 # numbers across c: the innovations of the c = 1 sample are reused.
 # The missing-information term is E Var(S_Theta(t) | X) from the conditional
 # mechanism distribution (missing_mux), time-averaged over (0, 5].
-# Output: output/values_dial.tex, output/dial_compare.csv, output/dial_B.csv
+# Output: output/values_dial.tex, output/dial_compare.csv, output/dial_B.csv, output/dial_B_ref.csv
 
 source("R/worlds.R")
 source("R/macros.R")
@@ -53,6 +53,7 @@ for (cc in cvals) {
 res <- do.call(rbind, rows)
 res$share_missing <- res$missing / (res$missing + res$intrinsic)
 write.csv(res, "output/dial_B.csv", row.names = FALSE)
+write.csv(ref, "output/dial_B_ref.csv", row.names = FALSE)
 
 ## Macros ----------------------------------------------------------------------------
 sh_ref <- function(I) { m <- ref$missing_mux[ref$info == I]; m / (m + intrinsic) }
